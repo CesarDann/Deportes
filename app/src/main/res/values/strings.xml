@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deportes</string>
+    <string name="list_fragment_label">Deportes</string>
+    <string name="detail_fragment_label">Informacion</string>
+
+    <string name="baseball">Baseball</string>
+    <string name="badminton">Badminton</string>
+    <string name="basketball">Basketball</string>
+    <string name="bowling">Bolos</string>
+    <string name="cycling">Ciclismo</string>
+    <string name="golf">Golf</string>
+    <string name="running">Atletismo</string>
+    <string name="soccer">Futbol</string>
+    <string name="swimming">Natacion</string>
+    <string name="table_tennis">Tenis de mesa</string>
+    <string name="tennis">Tenis</string>
+
+    <string name="baseball_subtitle">Deporte de equipo con bate y pelota.</string>
+    <string name="baseball_detail">El baseball se juega entre dos equipos de nueve jugadores. El objetivo es batear la pelota y recorrer las bases para anotar carreras. Es muy popular en América y parte del programa olímpico.</string>
+
+    <string name="badminton_subtitle">Velocidad y precisión con raquetas.</string>
+    <string name="badminton_detail">El badminton se juega con raquetas ligeras y un volante. Es un deporte rápido que requiere reflejos y estrategia. Se practica en interiores y es parte de los Juegos Olímpicos.</string>
+
+    <string name="basketball_subtitle">Encesta y domina la cancha.</string>
+    <string name="basketball_detail">El basketball enfrenta a dos equipos de cinco jugadores. El objetivo es encestar el balón en el aro rival. Es dinámico, físico y ampliamente practicado en todo el mundo.</string>
+
+    <string name="bowling_subtitle">Precisión y fuerza en cada tiro.</string>
+    <string name="bowling_detail">El bowling consiste en derribar diez pinos con una bola pesada. Se juega individualmente o en equipos, y aunque no es olímpico, es muy popular en centros recreativos.</string>
+
+    <string name="cycling_subtitle">Velocidad sobre dos ruedas.</string>
+    <string name="cycling_detail">El ciclismo incluye modalidades como ruta, pista y montaña. Requiere resistencia, técnica y estrategia. Es un deporte olímpico con gran tradición en Europa y América.</string>
+
+    <string name="golf_subtitle">Concentración y precisión en el green.</string>
+    <string name="golf_detail">El golf se juega golpeando una pelota hacia hoyos distribuidos en un campo. Cada golpe cuenta, y la precisión es clave. Aunque no siempre olímpico, tiene torneos prestigiosos como el Masters.</string>
+
+    <string name="running_subtitle">La base de todos los deportes.</string>
+    <string name="running_detail">El atletismo abarca carreras, saltos y lanzamientos. Es el deporte más antiguo y esencial en los Juegos Olímpicos. Requiere velocidad, fuerza y técnica.</string>
+
+    <string name="soccer_subtitle">Pasión global en cada gol.</string>
+    <string name="soccer_detail">El fútbol enfrenta a dos equipos de once jugadores. El objetivo es anotar goles en la portería rival. Es el deporte más popular del mundo y parte fundamental de los Juegos Olímpicos.</string>
+
+    <string name="swimming_subtitle">Dominio del agua y resistencia.</string>
+    <string name="swimming_detail">La natación incluye estilos como libre, pecho, espalda y mariposa. Es un deporte olímpico que exige técnica, fuerza y coordinación. Se practica en piscinas y aguas abiertas.</string>
+
+    <string name="table_tennis_subtitle">Reflejos y estrategia en miniatura.</string>
+    <string name="table_tennis_detail">El tenis de mesa se juega con paletas y una pelota ligera sobre una mesa. Es rápido, técnico y olímpico. Requiere precisión y agilidad mental.</string>
+
+    <string name="tennis_subtitle">Elegancia y potencia en la cancha.</string>
+    <string name="tennis_detail">El tenis se juega entre dos o cuatro jugadores. El objetivo es golpear la pelota sobre la red y dentro del área rival. Es olímpico y tiene torneos icónicos como Wimbledon.</string>
+
+
+
+    <plurals name="player_count_caption">
+        <item quantity="one">1 Deportista</item>
+        <item quantity="other">%1$d Deportistas</item>
+    </plurals>
+    <string name="olympic_caption">Olimpico</string>
+
+    <string name="back_button">Regreso</string>
+</resources>
